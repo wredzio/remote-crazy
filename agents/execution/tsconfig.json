@@ -10,6 +10,8 @@
     { "path": "../../packages/config" },
     { "path": "../../packages/logger" },
     { "path": "../../packages/sd-algorithm" },
-    { "path": "../../packages/data-provider" }
+    { "path": "../../packages/data-provider" },
+    { "path": "../../packages/saxobank-client" },
+    { "path": "../../packages/notion-client" }
   ]
 }

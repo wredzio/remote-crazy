@@ -15,7 +15,15 @@
     "@rc/logger": "workspace:*",
     "@rc/agent-scanner": "workspace:*",
     "@rc/agent-analysis": "workspace:*",
-    "@rc/agent-execution": "workspace:*"
+    "@rc/agent-execution": "workspace:*",
+    "@rc/saxobank-client": "workspace:*",
+    "@rc/data-provider": "workspace:*",
+    "@rc/sd-algorithm": "workspace:*",
+    "@rc/notion-client": "workspace:*",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "@types/node-cron": "^3.0.11"
   },
   "files": ["dist"]
 }

@@ -20,7 +20,9 @@
     "@rc/config": "workspace:*",
     "@rc/logger": "workspace:*",
     "@rc/sd-algorithm": "workspace:*",
-    "@rc/data-provider": "workspace:*"
+    "@rc/data-provider": "workspace:*",
+    "@rc/saxobank-client": "workspace:*",
+    "@rc/notion-client": "workspace:*"
   },
   "files": ["dist"]
 }
