@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "composite": true,
+    "incremental": true,
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "references": [
+    { "path": "packages/types" },
+    { "path": "packages/config" },
+    { "path": "packages/logger" },
+    { "path": "packages/saxobank-client" },
+    { "path": "packages/data-provider" },
+    { "path": "packages/sd-algorithm" },
+    { "path": "packages/notion-client" },
+    { "path": "agents/scanner" },
+    { "path": "agents/analysis" },
+    { "path": "agents/execution" },
+    { "path": "agents/backtesting" },
+    { "path": "apps/orchestrator" }
+  ]
+}

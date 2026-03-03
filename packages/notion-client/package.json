@@ -1,0 +1,25 @@
+{
+  "name": "@rc/notion-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "rm -rf dist *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@rc/types": "workspace:*",
+    "@rc/config": "workspace:*",
+    "@rc/logger": "workspace:*",
+    "@notionhq/client": "^2.2.15"
+  },
+  "files": ["dist"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@rc/orchestrator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@rc/types": "workspace:*",
+    "@rc/config": "workspace:*",
+    "@rc/logger": "workspace:*",
+    "@rc/agent-scanner": "workspace:*",
+    "@rc/agent-analysis": "workspace:*",
+    "@rc/agent-execution": "workspace:*"
+  },
+  "files": ["dist"]
+}
