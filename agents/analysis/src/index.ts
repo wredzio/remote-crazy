@@ -1,1 +1,1 @@
-// agents/analysis
+export { AnalysisAgent } from './analysis-agent.js';
