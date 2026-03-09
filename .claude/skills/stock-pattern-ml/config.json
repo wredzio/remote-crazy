@@ -1,0 +1,18 @@
+{
+    "saxo_token": "",
+    "saxo_base_url": "https://gateway.saxobank.com/sim",
+    "data_dir": "./scripts/data",
+    "window_size": 50,
+    "prediction_horizons": [1, 5, 10, 20],
+    "default_horizon": 5,
+    "classification_threshold": 0.01,
+    "knn_neighbors": 50,
+    "autoencoder_latent_dim": 32,
+    "autoencoder_epochs": 150,
+    "train_test_split_years": {
+        "train": 4,
+        "test": 1
+    },
+    "request_delay_ms": 600,
+    "exchange_id": "WSE"
+}
